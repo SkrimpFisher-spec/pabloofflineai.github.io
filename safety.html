@@ -16,6 +16,7 @@
             --ink: #24231f;
             --ink-soft: #57534a;
             --rule: #e2dccf;
+            --ink-faint: #8a857a;
             --blue: #1d5fa6;
             --blue-dark: #164a82;
             --highlight: #ffec99;
@@ -34,16 +35,52 @@
         a { color: var(--blue); text-underline-offset: 3px; }
         a:hover { color: var(--blue-dark); }
         nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
             display: flex;
             justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-            padding: 1.1rem 6vw;
+            align-items: baseline;
+            gap: 1.5rem;
+            padding: 0.9rem 5%;
+            background: var(--paper);
             border-bottom: 1px solid var(--rule);
-            font-family: var(--sans);
-            font-size: 0.95rem;
         }
-        nav a.logo { color: var(--ink); text-decoration: none; font-weight: 650; letter-spacing: -0.02em; }
+        .logo {
+            font-family: var(--serif);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--ink);
+            text-decoration: none;
+            letter-spacing: -0.01em;
+        }
+        .logo span {
+            font-family: var(--sans);
+            font-size: 0.8rem;
+            font-weight: 400;
+            color: var(--ink-faint);
+            margin-left: 0.4rem;
+        }
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        .nav-links a {
+            font-family: var(--sans);
+            font-size: 0.9rem;
+            color: var(--ink-soft);
+            text-decoration: none;
+        }
+        .nav-links a:hover { color: var(--ink); text-decoration: underline; }
+        .nav-links a.nav-current { color: var(--blue); font-weight: 600; text-decoration: underline; }
+        @media (max-width: 1100px) {
+            .nav-links li { display: none; }
+            .nav-links li.keep { display: list-item; }
+        }
         main { max-width: 42rem; margin: 0 auto; padding: 3.5rem 1.4rem 5rem; }
         .kicker {
             font-family: var(--sans);
@@ -72,8 +109,8 @@
             background: linear-gradient(transparent 58%, var(--highlight) 58%);
             padding: 0 0.08em;
         }
-        ul { margin: 0 0 1rem; padding-left: 1.2rem; }
-        li { margin: 0.35rem 0; }
+        main ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+        main li { margin: 0.35rem 0; }
         .end {
             margin-top: 2.8rem;
             padding-top: 1.4rem;
@@ -85,8 +122,18 @@
 </head>
 <body>
     <nav>
-        <a class="logo" href="https://www.pablooffline.com">Pablo</a>
-        <a href="terms.html">Terms</a>
+        <a href="https://www.pablooffline.com" class="logo">Pablo<span>Offline AI</span></a>
+        <ul class="nav-links">
+            <li class="keep"><a href="https://www.pablooffline.com/#how-it-works">How It Works</a></li>
+            <li class="keep"><a href="safety.html" class="nav-current">Safety</a></li>
+            <li><a href="https://www.pablooffline.com/#features">Features</a></li>
+            <li><a href="https://www.pablooffline.com/#security">Security</a></li>
+            <li><a href="https://www.pablooffline.com/#screenshots">Screenshots</a></li>
+            <li><a href="https://www.pablooffline.com/#faq">FAQ</a></li>
+            <li><a href="https://www.pablooffline.com/#about">About</a></li>
+            <li class="keep"><a href="buy.html">Buy License</a></li>
+            <li class="keep"><a href="downloadpage.html">Download</a></li>
+        </ul>
     </nav>
     <main>
         <p class="kicker">Safety</p>

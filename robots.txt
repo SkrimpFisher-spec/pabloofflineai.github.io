@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+
+# Facts for answer engines: https://www.pablooffline.com/llms.txt
 Sitemap: https://www.pablooffline.com/sitemap.xml

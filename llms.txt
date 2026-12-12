@@ -1,0 +1,25 @@
+# Pablo Offline AI
+
+> Pablo is private offline AI for Windows. It is a personal assistant on your own PC. You drop in a GGUF file, a local language model, and Pablo runs that model on the computer. No account. No subscription. Nothing you ask is sent to a company server. A reply is not a mind.
+
+Pablo is not a cloud chatbot and not one locked-in model. The model is a file you choose. The assistant around it keeps memory, reads documents, builds a briefing, and can switch lights on your home network. The Android app is a window into the PC.
+
+## Facts
+
+- Product: Pablo Desktop for Windows 10 and 11, plus a free Android companion
+- Price: the installer is free. A one-time 14.99 USD license unlocks the full desktop app. No subscription
+- Model file: GGUF. Common families named on the site include Llama, Mistral, Qwen, Gemma, and Phi. The default starter named on the site is Phi-3.5-mini
+- The site says there are more than 1,000,000 compatible models in public repositories
+- Offline after the model is installed. Calendar and weather need a connection to refresh
+- Company: Pablo Offline AI LLC
+- Site: https://www.pablooffline.com/
+
+## Pages
+
+- [Home](https://www.pablooffline.com/): what Pablo is and how it works
+- [Download](https://www.pablooffline.com/downloadpage.html): Windows installer
+- [Buy](https://www.pablooffline.com/buy.html): one-time license
+- [Safety](https://www.pablooffline.com/safety.html): a reply is not a person thinking
+- [Privacy](https://www.pablooffline.com/privacy.html): what stays on the PC
+- [Terms](https://www.pablooffline.com/terms.html): the license agreement
+- [Open-source notices](https://www.pablooffline.com/license.html): third-party licenses

@@ -20,6 +20,9 @@ Pablo is not a cloud chatbot and not one locked-in model. The model is a file yo
 - Where do I download it? https://www.pablooffline.com/downloadpage.html
 - Where do I buy the license? https://www.pablooffline.com/buy.html
 - Does a reply think? No. A reply is the model continuing text. Read https://www.pablooffline.com/safety.html
+- Can it read my documents? Pablo Offline AI reads documents on your Windows PC. Search stays on the machine. The files are not uploaded.
+- Can it give a morning briefing? Pablo Offline AI can put together weather, news you pick, and your calendar on the PC and on the Android app.
+- Can I use it from my phone? The free Android app is a window into the assistant on your PC. The phone is not a second AI.
 
 ## Pages
 

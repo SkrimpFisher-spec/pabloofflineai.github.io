@@ -7,6 +7,14 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+# Claude search index, and a person in Claude opening a page.
+# https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: *
 Allow: /
 

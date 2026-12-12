@@ -14,6 +14,13 @@ Pablo is not a cloud chatbot and not one locked-in model. The model is a file yo
 - Company: Pablo Offline AI LLC
 - Site: https://www.pablooffline.com/
 
+## Questions
+
+- What is Pablo Offline AI? Pablo is private offline AI for Windows. It is a personal assistant on your PC. You drop in a GGUF file, a local language model, and Pablo runs that model on the computer. No account. No subscription. One-time license 14.99 USD. The Android app is free.
+- Where do I download it? https://www.pablooffline.com/downloadpage.html
+- Where do I buy the license? https://www.pablooffline.com/buy.html
+- Does a reply think? No. A reply is the model continuing text. Read https://www.pablooffline.com/safety.html
+
 ## Pages
 
 - [Home](https://www.pablooffline.com/): what Pablo is and how it works
